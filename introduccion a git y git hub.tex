@@ -1,0 +1,91 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{geometry}
+\geometry{margin=1in}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Juan Pablo Pedraza Contreras}
+\rhead{\textbf{Introducción a Git y GitHub}}
+\cfoot{\textit{Digitales III} \quad \thepage}
+
+\title{\vspace{-2cm}Introducción práctica a Git y GitHub}
+\author{Juan Pablo Pedraza Contreras \ Universidad Santo Tomás}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{¿Qué es Git?}
+Git es un sistema de control de versiones distribuido, lo que significa que cada desarrollador trabaja con una copia completa del repositorio en su equipo, permitiendo trabajar sin conexión y sincronizar cambios con el servidor cuando sea necesario. Esto lo diferencia de los sistemas centralizados, que dependen constantemente de una conexión con el servidor principal.
+
+Gracias a su flexibilidad, rendimiento y amplio soporte en herramientas de desarrollo, Git se ha convertido en la opción preferida por equipos de software en todo el mundo. Además, cuenta con una gran comunidad de usuarios que genera documentación, tutoriales y soporte, facilitando su aprendizaje y resolución de dudas.
+
+\section{¿Qué es GitHub?}
+GitHub es una plataforma basada en la nube que permite almacenar y gestionar proyectos de software utilizando Git, un sistema de control de versiones. Esta herramienta facilita el trabajo colaborativo entre desarrolladores, ya que permite realizar cambios en el código, registrar su historial y sincronizar las modificaciones con otros miembros del equipo. Además de servir como repositorio remoto, GitHub ofrece funciones adicionales como seguimiento de errores, revisión de código y organización de tareas, convirtiéndolo en una solución integral para el desarrollo de software moderno.
+
+\begin{center}
+
+\section{Diferencias entre Git y GitHub}
+\begin{itemize}
+\item \textbf{Git} es un sistema de control de versiones (VCS) que se instala y ejecuta localmente en el computador del desarrollador. Su principal función es llevar un registro detallado de los cambios realizados en un proyecto, permitiendo guardar "instantáneas" del código en distintos momentos del tiempo. Esto facilita volver atrás si algo sale mal, trabajar con ramas independientes y fusionar cambios más adelante. Es ideal para trabajos individuales o entornos donde no se requiere colaboración en línea, ya que todo el control del proyecto se mantiene en el equipo del usuario sin necesidad de conexión a internet.
+\item \textbf{GitHub} es una plataforma en la nube que utiliza Git como base, pero amplía sus capacidades al permitir el trabajo colaborativo entre múltiples desarrolladores desde cualquier lugar. A través de interfaces como pull requests, issues y revisiones de código, GitHub permite que los equipos gestionen proyectos de manera eficiente. Además, ofrece herramientas adicionales como tableros de proyectos, acciones automatizadas, y perfiles públicos que fomentan la colaboración y la visibilidad del trabajo. Mientras Git gestiona las versiones de manera local, GitHub centraliza y organiza el trabajo en equipo en torno a esos mismos repositorios.
+\end{itemize}
+
+\section{Instalación de Git}
+\subsection{Windows}
+Se puede descargar desde \url{https://git-scm.com/}. Se recomienda instalar también Git Bash.
+
+\subsection{Linux/Mac}
+En sistemas basados en UNIX se puede instalar con el siguiente comando:
+\begin{verbatim}
+sudo apt install git
+\end{verbatim}
+
+\section{Comandos esenciales}
+\begin{itemize}
+\item \texttt{git init} -- Inicializa un repositorio Git
+\item \texttt{git clone } -- Clona un repositorio
+\item \texttt{git add } -- Agrega cambios al área de staging
+\item \texttt{git commit -m "mensaje"} -- Guarda los cambios
+\item \texttt{git push} -- Envía los cambios al repositorio remoto
+\item \texttt{git pull} -- Trae cambios del repositorio remoto
+\item \texttt{git status} -- Muestra el estado de los archivos
+\item \texttt{git log} -- Muestra el historial de cambios
+\end{itemize}
+
+\section{Flujo de trabajo básico}
+\begin{enumerate}
+\item Crear o clonar un repositorio
+\item Hacer cambios en el proyecto
+\item Agregar los archivos modificados
+\item Realizar un commit con un mensaje claro
+\item Subir los cambios a GitHub (\texttt{push})
+\end{enumerate}
+
+\section{Conclusión}
+\begin{itemize}
+Git y GitHub son herramientas fundamentales en el desarrollo de software moderno. Git, como sistema de control de versiones distribuido, permite a los desarrolladores trabajar de forma segura y ordenada, manteniendo un historial completo de los cambios realizados en un proyecto. Su naturaleza local le brinda flexibilidad al programador, facilitando el trabajo sin conexión y permitiendo experimentar con ramas sin comprometer el código principal.
+
+Por su parte, GitHub complementa y amplía las funcionalidades de Git al ofrecer una plataforma en línea para la colaboración y gestión de proyectos. No solo permite compartir repositorios y coordinar equipos de desarrollo, sino que también proporciona funcionalidades adicionales como seguimiento de errores, revisión de código, integración continua, y visibilidad profesional a través de perfiles públicos. En conjunto, Git y GitHub forman un ecosistema poderoso que mejora la productividad, la organización y la calidad del código, convirtiéndose en herramientas esenciales tanto para desarrolladores individuales como para equipos de cualquier tamaño.
+\end{itemize}
+
+\section{Referencias}
+\begin{itemize}
+\item “Acerca de GitHub y Git - Documentación de GitHub.” GitHub Docs, https://docs.github.com/es/get-started/start-your-journey/about-github-and-git. 
+\item “GitHub Docs.” GitHub Docs, https://docs.github.com/es.
+\item “Git vs GitHub: ¿Cuál es la Diferencia y cómo Empezar?” Kinsta, 21 August 2023, https://kinsta.com/es/base-de-conocimiento/git-vs-github/.
+\item “¿Qué es Git? - Azure DevOps.” Microsoft Learn, 5 October 2023, https://learn.microsoft.com/es-es/devops/develop/git/what-is-git.
+\item “Qué es Github, por qué es tan popular y cómo empezar.” Hostinger, 5 February 2025, https://www.hostinger.com/co/tutoriales/que-es-github.
+\end{itemize}
+
+\end{document}
+
